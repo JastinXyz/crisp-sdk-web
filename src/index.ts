@@ -21,6 +21,8 @@ import CrispTrigger from "./trigger";
 
 import CrispSession from "./session";
 
+import CrispBot from "./bot";
+
 export {
   EventsColors
 } from "./session";
@@ -102,6 +104,7 @@ class Crisp {
   user: CrispUser;
   message: CrispMessage;
   trigger: CrispTrigger;
+  bot: CrispBot;
 
   constructor() {
     this.chat    = new CrispChat(this);
@@ -109,6 +112,7 @@ class Crisp {
     this.user    = new CrispUser(this);
     this.message = new CrispMessage(this);
     this.trigger = new CrispTrigger(this);
+    this.bot     = new CrispBot(this);
   }
 
   configure(websiteId: string, options: Options = {}) {
